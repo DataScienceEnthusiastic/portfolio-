@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uday Vijay Diware - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4f6f9;
+      color: #1a1a1a;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .print-bar {
+      max-width: 850px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .print-btn {
+      background-color: #ffdb70;
+      color: #121212;
+      border: none;
+      padding: 10px 20px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: all 0.2s ease;
+    }
+    .print-btn:hover { background-color: #e6c253; }
+    .back-btn {
+      color: #4a5568;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 15px;
+    }
+    .resume-card {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 45px 50px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .header {
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 20px;
+      margin-bottom: 25px;
+    }
+    .name { font-size: 32px; font-weight: 700; color: #1a202c; letter-spacing: -0.5px; }
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #4a5568;
+    }
+    .contact-info a { color: #2b6cb0; text-decoration: none; }
+    .section { margin-bottom: 25px; }
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #2b6cb0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1.5px solid #cbd5e0;
+      padding-bottom: 5px;
+      margin-bottom: 12px;
+    }
+    .summary-text { font-size: 14.5px; color: #2d3748; }
+    .education-item, .project-item { margin-bottom: 15px; }
+    .item-header { display: flex; justify-content: space-between; align-items: baseline; }
+    .item-title { font-size: 16px; font-weight: 600; color: #1a202c; }
+    .item-date { font-size: 13.5px; color: #718096; font-weight: 500; }
+    .item-sub { font-size: 14px; color: #4a5568; font-weight: 500; margin-bottom: 5px; }
+    .bullets { margin-left: 18px; font-size: 14px; color: #2d3748; }
+    .bullets li { margin-bottom: 4px; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 10px;
+    }
+    .skill-badge {
+      background: #edf2f7;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #2d3748;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .print-bar { display: none; }
+      .resume-card { box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <a href="../index.html" class="back-btn">← Back to Portfolio</a>
+    <button onclick="window.print()" class="print-btn">🖨️ Save as PDF / Print</button>
+  </div>
+
+  <div class="resume-card">
+
+    <div class="header">
+      <h1 class="name">Uday Vijay Diware</h1>
+      <div class="contact-info">
+        <span>📧 <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a></span>
+        <span>📞 <a href="tel:+919096090141">09096090141</a></span>
+        <span>📍 Akola, Maharashtra, India</span>
+        <span>🔗 <a href="https://www.linkedin.com/in/uday-diware" target="_blank">LinkedIn: uday-diware</a></span>
+        <span>💻 <a href="https://github.com/DataScienceEnthusiastic" target="_blank">GitHub: DataScienceEnthusiastic</a></span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Summary</h2>
+      <p class="summary-text">
+        Computer Science graduate with hands-on experience in Python, SQL, machine learning, NLP, and data analysis. Built end-to-end applications involving recommendation systems, semantic search, RAG, and LLMs, with experience in statistical analysis, model evaluation, and deployment. Interested in applying data and machine learning to solve practical problems.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Education</h2>
+      
+      <div class="education-item">
+        <div class="item-header">
+          <span class="item-title">Computer Science and Engineering (B.E.)</span>
+          <span class="item-date">2021 — 2025</span>
+        </div>
+        <div class="item-sub">College Of Engineering and Technology Akola</div>
+        <p style="font-size:14px; color:#2d3748;">CGPA: <strong>8.45</strong></p>
+      </div>
+
+      <div class="education-item">
+        <div class="item-header">
+          <span class="item-title">Higher Secondary Certificate (HSC - Class XII)</span>
+          <span class="item-date">2019 — 2021</span>
+        </div>
+        <div class="item-sub">Zilla Parishad (ZP) Agarkar Junior College</div>
+        <p style="font-size:14px; color:#2d3748;">Percentage: <strong>93.4%</strong></p>
+      </div>
+
+      <div class="education-item">
+        <div class="item-header">
+          <span class="item-title">Secondary School Certificate (SSC - Class X)</span>
+          <span class="item-date">2019</span>
+        </div>
+        <div class="item-sub">Noel English High School</div>
+        <p style="font-size:14px; color:#2d3748;">Percentage: <strong>89.42%</strong></p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-item">
+        <div class="item-header">
+          <span class="item-title">Knowledge Radar | Multi-Modal RAG & Document Intelligence Platform</span>
+          <span class="item-date"><a href="https://github.com/DataScienceEnthusiastic/Knowledge_radar" target="_blank">GitHub Repo</a></span>
+        </div>
+        <ul class="bullets">
+          <li>Engineered a multi-modal RAG platform supporting 4 input types — PDFs, YouTube transcripts, Web URLs, and images — with automated text extraction, timestamped transcription, and OCR-based ingestion.</li>
+          <li>Built a dual-context retrieval and auditing pipeline using 500-character overlapping chunks, local ChromaDB vector indexing, and LLM-based synthesis to compare retrieved document evidence against live web information.</li>
+          <li>Implemented a 2-tier hybrid LLM routing architecture with Cloud LLMs as the primary inference layer and Ollama-based local models as automatic fallback for API failures, rate limits, or offline execution.</li>
+          <li>Developed real-time web verification and conflict detection to identify updates, inconsistencies, and omissions exposed through a FastAPI backend.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="item-header">
+          <span class="item-title">Research Paper Recommendation System | NLP & Recommendation Engine</span>
+          <span class="item-date"><a href="https://github.com/DataScienceEnthusiastic/Research_paper_recommendation" target="_blank">GitHub Repo</a></span>
+        </div>
+        <ul class="bullets">
+          <li>Developed an NLP-based research paper recommender using dual representation learning — TF-IDF for lexical matching and 384-dimensional Sentence-BERT embeddings for semantic similarity across paper titles and abstracts.</li>
+          <li>Engineered an end-to-end preprocessing and retrieval pipeline with LaTeX/citation removal, lemmatization, 10,000-feature TF-IDF vectorization, and cosine-similarity ranking for Top-K recommendations.</li>
+          <li>Benchmarked recommendation quality across 200 random queries at Top-5, Top-10, and Top-20 cutoffs using Precision@K, Mean Reciprocal Rank (MRR), diversity, and catalog coverage.</li>
+          <li>Built a global research-landscape module using K-Means clustering, PCA, and t-SNE, with interactive Plotly visualization to map papers and identify research-topic clusters.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-badge">• Python</div>
+        <div class="skill-badge">• SQL</div>
+        <div class="skill-badge">• Pandas & NumPy</div>
+        <div class="skill-badge">• Scikit-learn</div>
+        <div class="skill-badge">• Statistics</div>
+        <div class="skill-badge">• Machine Learning</div>
+        <div class="skill-badge">• A/B Testing</div>
+        <div class="skill-badge">• RAG & LLMs</div>
+        <div class="skill-badge">• Git & GitHub</div>
+        <div class="skill-badge">• FastAPI</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Awards & Accomplishments</h2>
+      <p style="font-size:14.5px; color:#2d3748;">
+        <strong>Academic Excellence Award</strong> — College of Engineering and Technology Akola<br>
+        Won Academic Excellence Award worth ₹11,000/- INR for outstanding academic performance.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
