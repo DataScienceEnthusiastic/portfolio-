@@ -29,3 +29,42 @@ filterButtons.forEach((button) => {
 // Footer year
 const yearEl = document.querySelector('[data-year]');
 if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+// Contact form: instant AJAX submit, no redirect/captcha page
+const contactForm = document.querySelector('.contact-form');
+if (contactForm) {
+  const statusEl = contactForm.querySelector('[data-form-status]');
+  const submitBtn = contactForm.querySelector('[data-submit-btn]');
+  contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const data = Object.fromEntries(new FormData(contactForm).entries());
+    if (data._honey) return; // spam bot
+    submitBtn.disabled = true;
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = 'Sending…';
+    statusEl.textContent = '';
+    statusEl.className = 'form-status';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/udaydiware@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ ...data, _captcha: 'false' }),
+        signal: controller.signal,
+      });
+      const result = await res.json().catch(() => ({}));
+      if (!res.ok || String(result.success) !== 'true') throw new Error('send failed');
+      contactForm.reset();
+      statusEl.textContent = '✓ Message sent. I usually reply within a day.';
+      statusEl.classList.add('is-success');
+    } catch {
+      statusEl.innerHTML = 'Could not send just now — please email me directly at <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>.';
+      statusEl.classList.add('is-error');
+    } finally {
+      clearTimeout(timer);
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalText;
+    }
+  });
+}
