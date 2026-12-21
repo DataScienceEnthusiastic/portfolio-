@@ -38,7 +38,7 @@ if (contactForm) {
   contactForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(contactForm).entries());
-    if (data._honey) return; // spam bot
+    if (data.botcheck) return; // spam bot
     submitBtn.disabled = true;
     const originalText = submitBtn.textContent;
     submitBtn.textContent = 'Sending…';
@@ -47,19 +47,19 @@ if (contactForm) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 6000);
     try {
-      const res = await fetch('https://formsubmit.co/ajax/udaydiware@gmail.com', {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ ...data, _captcha: 'false' }),
+        body: JSON.stringify(data),
         signal: controller.signal,
       });
       const result = await res.json().catch(() => ({}));
-      if (!res.ok || String(result.success) !== 'true') throw new Error('send failed');
+      if (!res.ok || result.success !== true) throw new Error('send failed');
       contactForm.reset();
       statusEl.textContent = '✓ Message sent. I usually reply within a day.';
       statusEl.classList.add('is-success');
     } catch {
-      // FormSubmit is down/slow: fall back instantly to the visitor's mail app, prefilled.
+      // Form service is down/slow: fall back instantly to the visitor's mail app, prefilled.
       const subject = encodeURIComponent('Portfolio contact — ' + (data.name || ''));
       const body = encodeURIComponent((data.message || '') + '\n\n— ' + (data.name || '') + ' (' + (data.email || '') + ')');
       statusEl.innerHTML = 'Form service is slow right now — opening your mail app instead, message prefilled. Or write to <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>.';
