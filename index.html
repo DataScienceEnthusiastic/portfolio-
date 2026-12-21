@@ -1,866 +1,522 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uday Vijay Diware - Personal Portfolio</title>
+  <title>Uday Vijay Diware — ML &amp; AI Engineer</title>
+  <meta name="description" content="Uday Vijay Diware is an ML & AI Engineer and Computer Science graduate (2025) based in Akola, Maharashtra, India. He builds retrieval-augmented generation systems, NLP recommenders, and quantitative decision tools with Python, FastAPI, and Streamlit.">
+  <meta name="author" content="Uday Vijay Diware">
+  <link rel="canonical" href="https://datascienceenthusiastic.github.io/portfolio-/">
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Uday Vijay Diware — ML &amp; AI Engineer">
+  <meta property="og:description" content="ML & AI Engineer building RAG systems, NLP recommenders, and quantitative decision tools. Python · SQL · FastAPI · Streamlit.">
+  <meta property="og:url" content="https://datascienceenthusiastic.github.io/portfolio-/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Uday Vijay Diware — ML &amp; AI Engineer">
+  <meta name="twitter:description" content="ML & AI Engineer building RAG systems, NLP recommenders, and quantitative decision tools.">
 
-  <!--
-    - custom css link
-  -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%232dd4bf' text-anchor='middle'%3EUD%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Uday Vijay Diware",
+    "jobTitle": "ML & AI Engineer",
+    "email": "mailto:udaydiware@gmail.com",
+    "telephone": "+91 90960 90141",
+    "url": "https://datascienceenthusiastic.github.io/portfolio-/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Akola",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "College of Engineering and Technology Akola"
+    },
+    "sameAs": [
+      "https://github.com/DataScienceEnthusiastic",
+      "https://www.linkedin.com/in/uday-diware"
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!--
-    - #MAIN
-  -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Uday Vijay Diware — home">
+        <span class="brand-mark" aria-hidden="true">UD</span>
+        <span class="brand-name">Uday Vijay Diware</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-ghost btn-small header-resume" href="./assets/resume.html">Resume</a>
+    </div>
+  </header>
 
-  <main>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">ML &amp; AI Engineer · Computer Science, Class of 2025</p>
+          <h1 id="hero-heading">I build AI systems that show their work.</h1>
+          <p class="hero-lede">
+            I'm Uday Vijay Diware, a Computer Science graduate from Akola, Maharashtra.
+            My projects focus on retrieval-augmented generation with verifiable citations,
+            NLP recommendation, and quantitative decision tools — systems where every
+            answer can be traced back to its source.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View selected projects</a>
+            <a class="btn btn-ghost" href="./assets/resume.html">View resume</a>
+          </div>
+          <ul class="hero-meta">
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Akola, Maharashtra, India
+            </li>
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>
+            </li>
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+              <a href="https://github.com/DataScienceEnthusiastic" target="_blank" rel="noopener noreferrer">github.com/DataScienceEnthusiastic</a>
+            </li>
+            <li>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              <a href="https://www.linkedin.com/in/uday-diware" target="_blank" rel="noopener noreferrer">linkedin.com/in/uday-diware</a>
+            </li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="monogram">UD</div>
+          <p class="hero-card-role">ML · AI · DATA</p>
+          <ul class="hero-card-stack">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>FastAPI</li>
+            <li>Streamlit</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <!--
-      - #SIDEBAR
-    -->
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <p class="section-kicker">About</p>
+        <h2 id="about-heading">Engineering AI you can audit</h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I graduated in Computer Science and Engineering in 2025 from the College of
+              Engineering and Technology Akola. Since then I have been building end-to-end
+              machine learning and AI applications — document intelligence and RAG,
+              recommendation systems, support-ticket routing, and financial decision tools.
+            </p>
+            <p>
+              A theme runs through the work: provenance. Knowledge Radar answers with
+              citations that point back to the exact source passage. The Financial Due
+              Diligence Engine preserves where every extracted value came from. The
+              Real-Estate-Analyzer shows the formula behind every number it reports.
+              I would rather ship a system that is honest about its limits than one
+              that hides them behind a confident interface.
+            </p>
+            <p>
+              I am open to ML / AI Engineer and Data Scientist roles. The fastest way
+              to reach me is email or LinkedIn.
+            </p>
+          </div>
+          <ul class="focus-list">
+            <li>
+              <h3>Retrieval &amp; document intelligence</h3>
+              <p>Hybrid dense + BM25 retrieval, structure-aware chunking, cited generation, and tenant-isolated storage.</p>
+            </li>
+            <li>
+              <h3>NLP &amp; recommendation</h3>
+              <p>TF-IDF and Sentence-BERT representations, clustering, and interactive exploration of text corpora.</p>
+            </li>
+            <li>
+              <h3>Quantitative decision systems</h3>
+              <p>Rule-explicit financial modelling with sourced assumptions, downside scenarios, and auditable exports.</p>
+            </li>
+            <li>
+              <h3>Applied ML with guardrails</h3>
+              <p>Classifiers deployed assist-only, with confidence checks, deterministic business rules, and audit logging.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <aside class="sidebar" data-sidebar>
+    <!-- Projects -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <p class="section-kicker">Selected work</p>
+        <h2 id="projects-heading">Projects</h2>
+        <p class="section-intro">
+          Six public projects, each linked to its GitHub repository. Descriptions state
+          only what the code currently does.
+        </p>
 
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Uday Vijay Diware" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Uday Vijay Diware">Uday Vijay Diware</h1>
-
-          <p class="title">CS Graduate | ML & AI Engineer</p>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="rag" aria-pressed="false">RAG &amp; LLMs</button>
+          <button type="button" class="filter-btn" data-filter="nlp" aria-pressed="false">NLP &amp; ML</button>
+          <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">Data &amp; decision systems</button>
+          <button type="button" class="filter-btn" data-filter="agents" aria-pressed="false">AI agents</button>
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
+        <ul class="project-grid">
+          <li class="project-card" data-category="rag">
+            <div class="project-visual visual-rag" aria-hidden="true">
+              <span class="visual-tag">RAG · Document intelligence</span>
+              <span class="visual-title">Knowledge<br>Radar</span>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Knowledge Radar</h3>
+                <span class="status-badge">In active development</span>
+              </div>
+              <p class="project-summary">
+                Tenant-isolated document-intelligence and RAG application. It ingests PDFs,
+                images (OCR), webpages, YouTube captions, and text/Markdown, then answers
+                questions with verifiable citations — and abstains when the evidence is
+                insufficient.
+              </p>
+              <ul class="project-points">
+                <li>Hybrid retrieval: FastEmbed dense embeddings (bge-small-en-v1.5) plus BM25, fused with Reciprocal Rank Fusion</li>
+                <li>SQLite (WAL) system of record with provenance-preserving, structure-aware chunking</li>
+                <li>Answers carry [E#] citations validated against retrieved evidence</li>
+                <li>Per-tenant data isolation, SSRF-safe webpage fetching, FastAPI service with a Streamlit UI</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>FastAPI</li><li>SQLite</li><li>FastEmbed</li><li>BM25</li><li>Streamlit</li>
+              </ul>
+              <a class="project-link" href="https://github.com/DataScienceEnthusiastic/Knowledge_radar" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
 
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
+          <li class="project-card" data-category="data">
+            <div class="project-visual visual-data" aria-hidden="true">
+              <span class="visual-tag">Quantitative underwriting</span>
+              <span class="visual-title">Real-Estate<br>Analyzer</span>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Real-Estate-Analyzer</h3>
+              </div>
+              <p class="project-summary">
+                Institutional-style underwriting engine for Pune residential real estate.
+                It answers whether a home is worth buying at a given price on a given
+                income — and what would have to go wrong for that answer to change.
+              </p>
+              <ul class="project-points">
+                <li>Four-gate decision engine: affordability, downside survival, yield sanity, and wealth creation versus alternatives</li>
+                <li>Maharashtra/India statutory and tax rules modelled explicitly, with sourced assumptions</li>
+                <li>Underwrites all 43 Pune localities in its dataset and ranks the top matches for a buyer profile</li>
+                <li>Step-by-step formula proofs in the UI, with PDF memorandum and CSV audit exports</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>Streamlit</li><li>Financial modelling</li><li>YAML assumptions</li>
+              </ul>
+              <a class="project-link" href="https://github.com/DataScienceEnthusiastic/Real-Estate-Analyzer" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
 
+          <li class="project-card" data-category="nlp">
+            <div class="project-visual visual-nlp" aria-hidden="true">
+              <span class="visual-tag">NLP · Classification</span>
+              <span class="visual-title">Vireo<br>Support</span>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Vireo Support</h3>
+              </div>
+              <p class="project-summary">
+                AI-assisted support-ticket classification and routing prototype. It reads a
+                customer's opening message, predicts a support category, recommends the
+                owning team, and records the decision for audit.
+              </p>
+              <ul class="project-points">
+                <li>Word TF-IDF + Logistic Regression classifier across 11 support categories</li>
+                <li>Deterministic routing layer keeps team-ownership rules outside the model</li>
+                <li>Confidence guardrails with a deliberately assist-only, human-in-the-loop workflow</li>
+                <li>Post-resolution fields excluded from model input to avoid target leakage</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Logistic Regression</li>
+              </ul>
+              <a class="project-link" href="https://github.com/DataScienceEnthusiastic/vireo_support_public" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
+
+          <li class="project-card" data-category="data">
+            <div class="project-visual visual-doc" aria-hidden="true">
+              <span class="visual-tag">Document extraction</span>
+              <span class="visual-title">Financial Due<br>Diligence Engine</span>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Financial Due Diligence Engine</h3>
+              </div>
+              <p class="project-summary">
+                Deterministic, provenance-preserving extraction layer for financial
+                documents. Every block, table, and cell in the output can be traced back
+                to exactly where it came from.
+              </p>
+              <ul class="project-points">
+                <li>Reads PDF, TXT, CSV, XLSX (normal and streaming), and legacy XLS files</li>
+                <li>Raw strings, signs, identifiers, and Excel formulas preserved verbatim — nothing rewritten or guessed</li>
+                <li>Scanned pages flagged as requiring OCR instead of being silently processed</li>
+                <li>Typed, schema-versioned JSON output with unit and integration tests in CI; no API keys required</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>PyMuPDF</li><li>openpyxl</li><li>JSON schema</li><li>pytest</li>
+              </ul>
+              <a class="project-link" href="https://github.com/DataScienceEnthusiastic/financial-due-diligence-engine" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
+
+          <li class="project-card" data-category="nlp">
+            <div class="project-visual visual-rec" aria-hidden="true">
+              <span class="visual-tag">NLP · Recommender</span>
+              <span class="visual-title">Research Paper<br>Recommendation</span>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Research Paper Recommendation System</h3>
+              </div>
+              <p class="project-summary">
+                Research-paper discovery system over arXiv metadata, combining lexical and
+                semantic representations with an interactive map of the research landscape.
+              </p>
+              <ul class="project-points">
+                <li>Dual representation: TF-IDF for lexical matching and 384-dimensional Sentence-BERT embeddings for semantic similarity</li>
+                <li>Scientific-text preprocessing: LaTeX and citation stripping, lemmatization</li>
+                <li>K-Means clustering with PCA and t-SNE, visualised as interactive Plotly landscape maps</li>
+                <li>Flask web interface with full-text search over titles and abstracts</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>Sentence-BERT</li><li>TF-IDF</li><li>Flask</li><li>Plotly</li>
+              </ul>
+              <a class="project-link" href="https://github.com/DataScienceEnthusiastic/Research_paper_recommendation" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
+
+          <li class="project-card" data-category="agents">
+            <div class="project-visual visual-agent" aria-hidden="true">
+              <span class="visual-tag">Multi-agent · LangGraph</span>
+              <span class="visual-title">Squadron<br>Trip</span>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3>SquadronTrip</h3>
+              </div>
+              <p class="project-summary">
+                Multi-agent travel planner that turns a natural-language trip request into
+                flight suggestions, hotel ideas, and a day-by-day itinerary.
+              </p>
+              <ul class="project-points">
+                <li>LangGraph workflow coordinating flight, hotel, itinerary, and response agents</li>
+                <li>Flight research via AviationStack and hotel research via Tavily search</li>
+                <li>Groq LLMs behind a FastAPI backend with a web interface</li>
+                <li>Conversation state persisted in PostgreSQL</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>Python</li><li>LangGraph</li><li>LangChain</li><li>FastAPI</li><li>PostgreSQL</li>
+              </ul>
+              <a class="project-link" href="https://github.com/DataScienceEnthusiastic/SquadronTrip---A-Multi-Agent-Travel-Planner-with-LangGraph" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </li>
+        </ul>
+        <p class="filter-empty" data-filter-empty hidden>No projects in this category yet.</p>
       </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:udaydiware@gmail.com" class="contact-link">udaydiware@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+919096090141" class="contact-link">+91 09096090141</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Akola, Maharashtra, India</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/uday-diware" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/DataScienceEnthusiastic" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="mailto:udaydiware@gmail.com" class="social-link" title="Email">
-              <ion-icon name="mail-outline"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <a href="./assets/resume.html" target="_blank" class="download-cv-btn">
-          <ion-icon name="download-outline"></ion-icon>
-          <span>Download Resume</span>
-        </a>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            Computer Science graduate with hands-on experience in Python, SQL, machine learning, NLP, and data analysis. Built end-to-end applications involving recommendation systems, semantic search, RAG, and LLMs, with experience in statistical analysis, model evaluation, and deployment.
-          </p>
-
-          <p>
-            Interested in applying data science and machine learning to solve practical problems. Experienced in hybrid local/cloud LLM routing architectures, vector indexing, multi-modal ingestion pipelines, and interactive data visualization.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="RAG & LLM icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Multi-Modal RAG & LLMs</h4>
-
-                <p class="service-item-text">
-                  Engineered multi-modal RAG platforms with ChromaDB vector indexing and 2-tier Cloud/Ollama fallback routing.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="NLP icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">NLP & Recommendation Engines</h4>
-
-                <p class="service-item-text">
-                  Built dual-representation (TF-IDF & Sentence-BERT) recommenders with interactive topic clustering.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="ML Analytics icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Machine Learning & Analytics</h4>
-
-                <p class="service-item-text">
-                  Statistical analysis, K-Means clustering, PCA, t-SNE, model evaluation (Precision@K, MRR), and A/B testing.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="Backend icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Backend & FastAPI Pipelines</h4>
-
-                <p class="service-item-text">
-                  Developing production REST backends, automated text ingestion, OCR, and real-time web conflict verification.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header class="resume-header-flex">
-          <h2 class="h2 article-title">Resume</h2>
-          <a href="./assets/resume.html" target="_blank" class="download-cv-header-btn">
-            <ion-icon name="download-outline"></ion-icon>
-            <span>Download Resume / CV</span>
-          </a>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Computer Science and Engineering</h4>
-
-              <span>2021 — 2025</span>
-
-              <p class="timeline-text">
-                College Of Engineering and Technology Akola<br>
-                <strong>CGPA: 8.45</strong>
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">(HSC) Class XII</h4>
-
-              <span>2019 — 2021</span>
-
-              <p class="timeline-text">
-                Zilla Parishad (ZP) Agarkar Junior College<br>
-                <strong>Percentage: 93.4%</strong>
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">(SSC) Class X</h4>
-
-              <span>2019</span>
-
-              <p class="timeline-text">
-                Noel English High School<br>
-                <strong>Percentage: 89.42%</strong>
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="trophy-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Awards & Accomplishments</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Academic Excellence Award</h4>
-
-              <span>College of Engineering and Technology Akola</span>
-
-              <p class="timeline-text">
-                Won Academic Excellence Award worth ₹11,000/- INR for outstanding academic performance.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Python</h5>
-                <data value="95">95%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">SQL</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Machine Learning & NLP</h5>
-                <data value="88">88%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 88%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">RAG & LLMs</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Pandas & NumPy</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Scikit-learn</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">FastAPI</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Statistics & A/B Testing</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Git & GitHub</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>RAG & LLMs</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>NLP & Machine Learning</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Data &amp; Decision Systems</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>AI Agents</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>RAG & LLMs</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>NLP & Machine Learning</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Data &amp; Decision Systems</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>AI Agents</button>
-              </li>
-
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <p class="section-kicker">Toolbox</p>
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages &amp; data</h3>
+            <ul class="tag-list">
+              <li>Python</li><li>SQL</li><li>pandas</li><li>NumPy</li><li>Statistics</li>
             </ul>
-
           </div>
+          <div class="skill-group">
+            <h3>Machine learning &amp; NLP</h3>
+            <ul class="tag-list">
+              <li>scikit-learn</li><li>TF-IDF</li><li>Sentence-BERT</li><li>FastEmbed</li>
+              <li>Logistic Regression</li><li>K-Means</li><li>PCA / t-SNE</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>LLMs &amp; retrieval</h3>
+            <ul class="tag-list">
+              <li>RAG</li><li>Hybrid retrieval (BM25 + dense)</li><li>Reciprocal Rank Fusion</li>
+              <li>LangGraph</li><li>LangChain</li><li>Cited generation</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; delivery</h3>
+            <ul class="tag-list">
+              <li>FastAPI</li><li>Flask</li><li>Streamlit</li><li>PostgreSQL</li>
+              <li>SQLite</li><li>Docker</li><li>Git &amp; GitHub</li><li>pytest</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <ul class="project-list">
+    <!-- Education -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <p class="section-kicker">Background</p>
+        <h2 id="education-heading">Education &amp; awards</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-main">
+              <h3>B.E. Computer Science and Engineering</h3>
+              <p>College of Engineering and Technology Akola</p>
+              <p class="timeline-detail">CGPA <strong>8.45</strong></p>
+            </div>
+            <p class="timeline-date">2021 — 2025</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-main">
+              <h3>Academic Excellence Award</h3>
+              <p>College of Engineering and Technology Akola</p>
+              <p class="timeline-detail">Award of ₹11,000 for outstanding academic performance</p>
+            </div>
+            <p class="timeline-date">Award</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-main">
+              <h3>Higher Secondary Certificate (Class XII)</h3>
+              <p>Zilla Parishad (ZP) Agarkar Junior College</p>
+              <p class="timeline-detail"><strong>93.4%</strong></p>
+            </div>
+            <p class="timeline-date">2019 — 2021</p>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-main">
+              <h3>Secondary School Certificate (Class X)</h3>
+              <p>Noel English High School</p>
+              <p class="timeline-detail"><strong>89.42%</strong></p>
+            </div>
+            <p class="timeline-date">2019</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-            <li class="project-item  active" data-filter-item data-category="rag & llms">
-              <a href="https://github.com/DataScienceEnthusiastic/Knowledge_radar" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card-custom">
-
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </div>
-
-                    <img src="./assets/images/knowledge-radar.jpg" alt="Knowledge Radar" loading="lazy">
-                  </figure>
-
-                  <div class="project-header-flex">
-                    <h3 class="project-title">Knowledge Radar</h3>
-                    <span class="github-badge">
-                      <ion-icon name="logo-github"></ion-icon> GitHub Repo
-                    </span>
-                  </div>
-
-                  <p class="project-category">Multi-Modal RAG & Document Intelligence Platform</p>
-
-                  <ul class="project-details-list">
-                    <li>• Engineered a multi-modal RAG platform supporting 4 input types: PDFs, YouTube transcripts, Web URLs, and images.</li>
-                    <li>• Built a dual-context retrieval pipeline using 500-character overlapping chunks, ChromaDB vector indexing, and LLM synthesis.</li>
-                    <li>• Implemented 2-tier hybrid LLM routing with Cloud LLMs as primary layer and Ollama-based local models as automatic fallback.</li>
-                    <li>• Developed real-time web verification and conflict detection exposed through a FastAPI backend.</li>
-                  </ul>
-
-                </div>
-              </a>
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="section-kicker">Contact</p>
+        <h2 id="contact-heading">Let's talk</h2>
+        <p class="section-intro">
+          Open to ML / AI Engineer and Data Scientist roles. Reach me directly, or send
+          a message with the form.
+        </p>
+        <div class="contact-grid">
+          <ul class="contact-options">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="nlp & machine learning">
-              <a href="https://github.com/DataScienceEnthusiastic/Research_paper_recommendation" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card-custom">
-
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </div>
-
-                    <img src="./assets/images/paper-recommender.jpg" alt="Research Paper Recommendation System" loading="lazy">
-                  </figure>
-
-                  <div class="project-header-flex">
-                    <h3 class="project-title">Research Paper Recommendation System</h3>
-                    <span class="github-badge">
-                      <ion-icon name="logo-github"></ion-icon> GitHub Repo
-                    </span>
-                  </div>
-
-                  <p class="project-category">NLP & Recommendation Engine</p>
-
-                  <ul class="project-details-list">
-                    <li>• NLP-based research paper recommender using dual representation: TF-IDF for lexical matching & 384d Sentence-BERT embeddings.</li>
-                    <li>• End-to-end preprocessing pipeline with LaTeX/citation removal, lemmatization & 10,000-feature TF-IDF vectorization.</li>
-                    <li>• Benchmarked quality across 200 random queries using Precision@K, MRR, diversity & catalog coverage cutoffs.</li>
-                    <li>• Built research-landscape visualization module using K-Means clustering, PCA, and t-SNE with interactive Plotly maps.</li>
-                  </ul>
-
-                </div>
-              </a>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919096090141">+91 90960 90141</a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="data &amp; decision systems">
-              <a href="https://github.com/DataScienceEnthusiastic/Real-Estate-Analyzer" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card-custom">
-
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </div>
-
-                    <img src="./assets/images/real-estate-analyzer.svg" alt="Real-Estate-Analyzer" loading="lazy">
-                  </figure>
-
-                  <div class="project-header-flex">
-                    <h3 class="project-title">Real-Estate-Analyzer</h3>
-                    <span class="github-badge">
-                      <ion-icon name="logo-github"></ion-icon> GitHub Repo
-                    </span>
-                  </div>
-
-                  <p class="project-category">Pune Residential Underwriting Engine</p>
-
-                  <ul class="project-details-list">
-                    <li>• Institutional-style underwriting: Maharashtra stamp duty &amp; Ready Reckoner floors, GST/TDS rules, Section 24/71B tax treatment, and post-2024 LTCG rules.</li>
-                    <li>• 4-gate decision engine covering affordability, downside survival under a +200 bps rate shock, yield sanity, and wealth creation vs FD/Nifty TRI.</li>
-                    <li>• Ranks all 43 Pune micro-markets against a financial profile, returning the Top 3 with rationale, plus PDF memorandum and CSV audit exports.</li>
-                  </ul>
-
-                </div>
-              </a>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/uday-diware" target="_blank" rel="noopener noreferrer">linkedin.com/in/uday-diware</a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="nlp & machine learning">
-              <a href="https://github.com/DataScienceEnthusiastic/vireo_support_public" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card-custom">
-
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </div>
-
-                    <img src="./assets/images/vireo-support.svg" alt="Vireo Support" loading="lazy">
-                  </figure>
-
-                  <div class="project-header-flex">
-                    <h3 class="project-title">Vireo Support</h3>
-                    <span class="github-badge">
-                      <ion-icon name="logo-github"></ion-icon> GitHub Repo
-                    </span>
-                  </div>
-
-                  <p class="project-category">AI-Assisted Ticket Classification &amp; Routing</p>
-
-                  <ul class="project-details-list">
-                    <li>• TF-IDF + Logistic Regression classifier across 11 support categories, with deterministic team routing, confidence guardrails, and audit logging.</li>
-                    <li>• 81.42% cross-validation accuracy (macro F1 82.09%); 83.6% on the representative benchmark and 52.0% on the harder challenge set.</li>
-                    <li>• Deliberately assist-only / human-in-the-loop — the evaluation did not justify fully automatic routing, so a human confirms every decision.</li>
-                  </ul>
-
-                </div>
-              </a>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/DataScienceEnthusiastic" target="_blank" rel="noopener noreferrer">github.com/DataScienceEnthusiastic</a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="data &amp; decision systems">
-              <a href="https://github.com/DataScienceEnthusiastic/financial-due-diligence-engine" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card-custom">
-
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </div>
-
-                    <img src="./assets/images/financial-due-diligence.svg" alt="Financial Due Diligence Engine" loading="lazy">
-                  </figure>
-
-                  <div class="project-header-flex">
-                    <h3 class="project-title">Financial Due Diligence Engine</h3>
-                    <span class="github-badge">
-                      <ion-icon name="logo-github"></ion-icon> GitHub Repo
-                    </span>
-                  </div>
-
-                  <p class="project-category">Provenance-Preserving Document Extraction</p>
-
-                  <ul class="project-details-list">
-                    <li>• Deterministic extraction for PDF, TXT, CSV, and XLSX/XLS financial documents, with every block, table, and cell traceable to its source.</li>
-                    <li>• Scanned pages are flagged as requiring OCR rather than silently processed; formulas and identifiers are preserved verbatim.</li>
-                    <li>• Typed schema (schema_version 1.0) with unit and integration tests — no API keys required.</li>
-                  </ul>
-
-                </div>
-              </a>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Akola, Maharashtra, India</span>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai agents">
-              <a href="https://github.com/DataScienceEnthusiastic/SquadronTrip---A-Multi-Agent-Travel-Planner-with-LangGraph" target="_blank" rel="noopener noreferrer" class="project-card-link">
-                <div class="project-card-custom">
-
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </div>
-
-                    <img src="./assets/images/squadrontrip.svg" alt="SquadronTrip" loading="lazy">
-                  </figure>
-
-                  <div class="project-header-flex">
-                    <h3 class="project-title">SquadronTrip</h3>
-                    <span class="github-badge">
-                      <ion-icon name="logo-github"></ion-icon> GitHub Repo
-                    </span>
-                  </div>
-
-                  <p class="project-category">Multi-Agent Travel Planner with LangGraph</p>
-
-                  <ul class="project-details-list">
-                    <li>• LangGraph workflow coordinating flight, hotel, itinerary, and response agents to turn a trip request into a day-by-day plan.</li>
-                    <li>• Groq LLMs with Tavily search and AviationStack flight data, served through a FastAPI backend.</li>
-                    <li>• Conversation state persisted in PostgreSQL.</li>
-                  </ul>
-
-                </div>
-              </a>
-            </li>
-
           </ul>
 
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://maps.google.com/maps?q=Akola,%20Maharashtra&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              width="400" height="300" loading="lazy" style="border:0;"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="https://formsubmit.co/udaydiware@gmail.com" method="POST" class="form" data-form>
-            <input type="hidden" name="_subject" value="Portfolio Contact Form: New Message from Visitor!">
-            <input type="hidden" name="_captcha" value="false">
+          <form class="contact-form" action="https://formsubmit.co/udaydiware@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Portfolio contact form — new message">
             <input type="hidden" name="_template" value="table">
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Your email</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" required>
+              </div>
             </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="6" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-note">The form is delivered by FormSubmit and includes a captcha check.</p>
           </form>
-
-        </section>
-
-      </article>
-
-    </div>
-
+        </div>
+      </div>
+    </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Uday Vijay Diware · Akola, Maharashtra, India</p>
+      <ul class="footer-links">
+        <li><a href="mailto:udaydiware@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/uday-diware" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/DataScienceEnthusiastic" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="./assets/resume.html">Resume</a></li>
+      </ul>
+    </div>
+  </footer>
 
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <script src="./assets/js/script.js" defer></script>
 </body>
-
 </html>

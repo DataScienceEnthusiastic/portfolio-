@@ -3,218 +3,273 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uday Vijay Diware - Resume</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <title>Uday Vijay Diware — Resume</title>
+  <meta name="description" content="Resume of Uday Vijay Diware, ML & AI Engineer — RAG systems, NLP recommenders, and quantitative decision tools.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%232dd4bf' text-anchor='middle'%3EUD%3C/text%3E%3C/svg%3E">
   <style>
+    :root {
+      --ink: #14202e;
+      --muted: #4b5b6d;
+      --accent: #0f766e;
+      --rule: #d7e0ea;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #f4f6f9;
-      color: #1a1a1a;
-      line-height: 1.6;
-      padding: 40px 20px;
+      font-family: var(--font);
+      background: #eef2f6;
+      color: var(--ink);
+      line-height: 1.55;
+      padding: 2rem 1rem 3rem;
     }
-    .print-bar {
-      max-width: 850px;
-      margin: 0 auto 20px auto;
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 1.1rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
     }
+    .back-link { font-weight: 600; }
     .print-btn {
-      background-color: #ffdb70;
-      color: #121212;
-      border: none;
-      padding: 10px 20px;
-      font-size: 15px;
-      font-weight: 600;
-      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 650;
+      background: #0b1220;
+      color: #fff;
+      border: 0;
+      border-radius: 9px;
+      padding: 0.65rem 1.2rem;
       cursor: pointer;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      transition: all 0.2s ease;
     }
-    .print-btn:hover { background-color: #e6c253; }
-    .back-btn {
-      color: #4a5568;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 15px;
-    }
-    .resume-card {
-      max-width: 850px;
+    .print-btn:hover { background: #1b2a44; }
+
+    .sheet {
+      max-width: 860px;
       margin: 0 auto;
-      background: #ffffff;
-      padding: 45px 50px;
-      border-radius: 12px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 12px 36px rgba(11, 18, 32, 0.12);
+      padding: 2.6rem 2.8rem;
     }
-    .header {
-      border-bottom: 2px solid #e2e8f0;
-      padding-bottom: 20px;
-      margin-bottom: 25px;
-    }
-    .name { font-size: 32px; font-weight: 700; color: #1a202c; letter-spacing: -0.5px; }
-    .contact-info {
+    header { border-bottom: 2.5px solid var(--ink); padding-bottom: 1.1rem; }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; line-height: 1.15; }
+    .role { font-size: 1.08rem; font-weight: 650; color: var(--accent); margin-top: 0.25rem; }
+    .contact-line {
+      margin-top: 0.8rem;
       display: flex;
       flex-wrap: wrap;
-      gap: 15px;
-      margin-top: 10px;
-      font-size: 14px;
-      color: #4a5568;
+      gap: 0.35rem 1.3rem;
+      font-size: 0.93rem;
+      color: var(--muted);
     }
-    .contact-info a { color: #2b6cb0; text-decoration: none; }
-    .section { margin-bottom: 25px; }
-    .section-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: #2b6cb0;
+    section { margin-top: 1.7rem; }
+    h2 {
+      font-size: 0.92rem;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
-      border-bottom: 1.5px solid #cbd5e0;
-      padding-bottom: 5px;
-      margin-bottom: 12px;
+      color: var(--accent);
+      border-bottom: 1.5px solid var(--rule);
+      padding-bottom: 0.35rem;
+      margin-bottom: 0.95rem;
     }
-    .summary-text { font-size: 14.5px; color: #2d3748; }
-    .education-item, .project-item { margin-bottom: 15px; }
-    .item-header { display: flex; justify-content: space-between; align-items: baseline; }
-    .item-title { font-size: 16px; font-weight: 600; color: #1a202c; }
-    .item-date { font-size: 13.5px; color: #718096; font-weight: 500; }
-    .item-sub { font-size: 14px; color: #4a5568; font-weight: 500; margin-bottom: 5px; }
-    .bullets { margin-left: 18px; font-size: 14px; color: #2d3748; }
-    .bullets li { margin-bottom: 4px; }
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 10px;
+    .summary { color: #263646; }
+    .item { margin-bottom: 1.15rem; }
+    .item:last-child { margin-bottom: 0; }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
     }
-    .skill-badge {
-      background: #edf2f7;
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-size: 13.5px;
-      font-weight: 500;
-      color: #2d3748;
+    .item-title { font-size: 1.02rem; font-weight: 700; }
+    .item-link { font-size: 0.88rem; font-weight: 600; white-space: nowrap; }
+    .item-sub { color: var(--muted); font-size: 0.94rem; }
+    .item-date { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+    ul.bullets { margin: 0.4rem 0 0 1.15rem; color: #263646; font-size: 0.95rem; }
+    ul.bullets li { margin-bottom: 0.28rem; }
+    .skills { display: grid; gap: 0.55rem; font-size: 0.95rem; }
+    .skills p { color: #263646; }
+    .skills strong { color: var(--ink); }
+
+    @media (max-width: 640px) {
+      .sheet { padding: 1.7rem 1.3rem; }
+      h1 { font-size: 1.65rem; }
     }
     @media print {
-      body { background: #ffffff; padding: 0; }
-      .print-bar { display: none; }
-      .resume-card { box-shadow: none; padding: 0; }
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .sheet { box-shadow: none; border-radius: 0; padding: 0; max-width: none; }
+      a { color: var(--ink); }
+      section, .item { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
-
-  <div class="print-bar">
-    <a href="../index.html" class="back-btn">← Back to Portfolio</a>
-    <button onclick="window.print()" class="print-btn">🖨️ Save as PDF / Print</button>
+  <div class="toolbar">
+    <a class="back-link" href="../index.html">&larr; Back to portfolio</a>
+    <button class="print-btn" type="button" onclick="window.print()">Save as PDF / Print</button>
   </div>
 
-  <div class="resume-card">
-
-    <div class="header">
-      <h1 class="name">Uday Vijay Diware</h1>
-      <div class="contact-info">
-        <span>📧 <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a></span>
-        <span>📞 <a href="tel:+919096090141">09096090141</a></span>
-        <span>📍 Akola, Maharashtra, India</span>
-        <span>🔗 <a href="https://www.linkedin.com/in/uday-diware" target="_blank">LinkedIn: uday-diware</a></span>
-        <span>💻 <a href="https://github.com/DataScienceEnthusiastic" target="_blank">GitHub: DataScienceEnthusiastic</a></span>
-      </div>
-    </div>
-
-    <div class="section">
-      <h2 class="section-title">Summary</h2>
-      <p class="summary-text">
-        Computer Science graduate with hands-on experience in Python, SQL, machine learning, NLP, and data analysis. Built end-to-end applications involving recommendation systems, semantic search, RAG, and LLMs, with experience in statistical analysis, model evaluation, and deployment. Interested in applying data and machine learning to solve practical problems.
+  <main class="sheet">
+    <header>
+      <h1>Uday Vijay Diware</h1>
+      <p class="role">ML &amp; AI Engineer</p>
+      <p class="contact-line">
+        <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>
+        <a href="tel:+919096090141">+91 90960 90141</a>
+        <span>Akola, Maharashtra, India</span>
+        <a href="https://www.linkedin.com/in/uday-diware" target="_blank" rel="noopener noreferrer">linkedin.com/in/uday-diware</a>
+        <a href="https://github.com/DataScienceEnthusiastic" target="_blank" rel="noopener noreferrer">github.com/DataScienceEnthusiastic</a>
       </p>
-    </div>
+    </header>
 
-    <div class="section">
-      <h2 class="section-title">Education</h2>
-      
-      <div class="education-item">
-        <div class="item-header">
-          <span class="item-title">Computer Science and Engineering (B.E.)</span>
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <p class="summary">
+        Computer Science graduate (2025) building end-to-end machine learning and AI
+        applications with Python, SQL, FastAPI, and Streamlit. Project work spans
+        retrieval-augmented generation with verifiable citations, NLP recommendation,
+        support-ticket routing with human-in-the-loop guardrails, and quantitative
+        financial decision tools. Consistent focus on provenance: systems whose
+        outputs can be traced back to their sources. Open to ML / AI Engineer and
+        Data Scientist roles.
+      </p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Knowledge Radar — Document Intelligence &amp; RAG</span>
+          <a class="item-link" href="https://github.com/DataScienceEnthusiastic/Knowledge_radar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="item-sub">Python · FastAPI · SQLite · FastEmbed · BM25 · Streamlit · In active development</p>
+        <ul class="bullets">
+          <li>Tenant-isolated RAG application ingesting PDFs, images (OCR), webpages, YouTube captions, and text/Markdown.</li>
+          <li>Hybrid retrieval combining FastEmbed dense embeddings with BM25 via Reciprocal Rank Fusion; SQLite (WAL) storage with provenance-preserving chunking.</li>
+          <li>Answers carry [E#] citations validated against retrieved evidence, with abstention when evidence is insufficient; SSRF-safe webpage fetching.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Real-Estate-Analyzer — Pune Residential Underwriter</span>
+          <a class="item-link" href="https://github.com/DataScienceEnthusiastic/Real-Estate-Analyzer" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="item-sub">Python · Streamlit · Financial modelling</p>
+        <ul class="bullets">
+          <li>Four-gate decision engine covering affordability, downside survival, yield sanity, and wealth creation versus alternatives.</li>
+          <li>Maharashtra/India statutory and tax rules modelled explicitly with sourced, confidence-labelled assumptions.</li>
+          <li>Underwrites all 43 Pune localities in its dataset; step-by-step formula proofs with PDF and CSV audit exports.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Vireo Support — Ticket Classification &amp; Routing</span>
+          <a class="item-link" href="https://github.com/DataScienceEnthusiastic/vireo_support_public" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="item-sub">Python · scikit-learn · TF-IDF · Logistic Regression</p>
+        <ul class="bullets">
+          <li>Classifier across 11 support categories with a deterministic team-routing layer kept outside the model.</li>
+          <li>Confidence guardrails and a deliberately assist-only, human-in-the-loop workflow with audit logging.</li>
+          <li>Post-resolution fields excluded from model input to avoid target leakage.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Financial Due Diligence Engine — Document Extraction</span>
+          <a class="item-link" href="https://github.com/DataScienceEnthusiastic/financial-due-diligence-engine" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="item-sub">Python · PyMuPDF · openpyxl · pytest</p>
+        <ul class="bullets">
+          <li>Deterministic extraction for PDF, TXT, CSV, XLSX, and XLS files with block-, table-, and cell-level provenance.</li>
+          <li>Formulas, identifiers, and raw strings preserved verbatim; scanned pages flagged as requiring OCR.</li>
+          <li>Typed, schema-versioned JSON output; unit and integration tests in CI; no API keys required.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Research Paper Recommendation System</span>
+          <a class="item-link" href="https://github.com/DataScienceEnthusiastic/Research_paper_recommendation" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="item-sub">Python · Sentence-BERT · TF-IDF · Flask · Plotly</p>
+        <ul class="bullets">
+          <li>Dual representation over arXiv metadata: TF-IDF lexical matching plus 384-dimensional Sentence-BERT embeddings.</li>
+          <li>Scientific-text preprocessing with LaTeX/citation stripping and lemmatization.</li>
+          <li>K-Means clustering with PCA and t-SNE, presented as interactive Plotly research-landscape maps.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">SquadronTrip — Multi-Agent Travel Planner</span>
+          <a class="item-link" href="https://github.com/DataScienceEnthusiastic/SquadronTrip---A-Multi-Agent-Travel-Planner-with-LangGraph" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="item-sub">Python · LangGraph · LangChain · FastAPI · PostgreSQL</p>
+        <ul class="bullets">
+          <li>LangGraph workflow coordinating flight, hotel, itinerary, and response agents.</li>
+          <li>Flight research via AviationStack, hotel research via Tavily, Groq LLMs behind a FastAPI backend.</li>
+          <li>Conversation state persisted in PostgreSQL.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <div class="skills">
+        <p><strong>Languages &amp; data:</strong> Python, SQL, pandas, NumPy, Statistics</p>
+        <p><strong>Machine learning &amp; NLP:</strong> scikit-learn, TF-IDF, Sentence-BERT, FastEmbed, Logistic Regression, K-Means, PCA / t-SNE</p>
+        <p><strong>LLMs &amp; retrieval:</strong> RAG, hybrid retrieval (BM25 + dense), Reciprocal Rank Fusion, LangGraph, LangChain, cited generation</p>
+        <p><strong>Backend &amp; delivery:</strong> FastAPI, Flask, Streamlit, PostgreSQL, SQLite, Docker, Git &amp; GitHub, pytest</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">B.E. Computer Science and Engineering</span>
           <span class="item-date">2021 — 2025</span>
         </div>
-        <div class="item-sub">College Of Engineering and Technology Akola</div>
-        <p style="font-size:14px; color:#2d3748;">CGPA: <strong>8.45</strong></p>
+        <p class="item-sub">College of Engineering and Technology Akola · CGPA 8.45</p>
       </div>
-
-      <div class="education-item">
-        <div class="item-header">
-          <span class="item-title">Higher Secondary Certificate (HSC - Class XII)</span>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Higher Secondary Certificate (Class XII)</span>
           <span class="item-date">2019 — 2021</span>
         </div>
-        <div class="item-sub">Zilla Parishad (ZP) Agarkar Junior College</div>
-        <p style="font-size:14px; color:#2d3748;">Percentage: <strong>93.4%</strong></p>
+        <p class="item-sub">Zilla Parishad (ZP) Agarkar Junior College · 93.4%</p>
       </div>
-
-      <div class="education-item">
-        <div class="item-header">
-          <span class="item-title">Secondary School Certificate (SSC - Class X)</span>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Secondary School Certificate (Class X)</span>
           <span class="item-date">2019</span>
         </div>
-        <div class="item-sub">Noel English High School</div>
-        <p style="font-size:14px; color:#2d3748;">Percentage: <strong>89.42%</strong></p>
+        <p class="item-sub">Noel English High School · 89.42%</p>
       </div>
-    </div>
+    </section>
 
-    <div class="section">
-      <h2 class="section-title">Projects</h2>
-
-      <div class="project-item">
-        <div class="item-header">
-          <span class="item-title">Knowledge Radar | Multi-Modal RAG & Document Intelligence Platform</span>
-          <span class="item-date"><a href="https://github.com/DataScienceEnthusiastic/Knowledge_radar" target="_blank">GitHub Repo</a></span>
+    <section aria-labelledby="awards-heading">
+      <h2 id="awards-heading">Awards</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Academic Excellence Award</span>
         </div>
-        <ul class="bullets">
-          <li>Engineered a multi-modal RAG platform supporting 4 input types — PDFs, YouTube transcripts, Web URLs, and images — with automated text extraction, timestamped transcription, and OCR-based ingestion.</li>
-          <li>Built a dual-context retrieval and auditing pipeline using 500-character overlapping chunks, local ChromaDB vector indexing, and LLM-based synthesis to compare retrieved document evidence against live web information.</li>
-          <li>Implemented a 2-tier hybrid LLM routing architecture with Cloud LLMs as the primary inference layer and Ollama-based local models as automatic fallback for API failures, rate limits, or offline execution.</li>
-          <li>Developed real-time web verification and conflict detection to identify updates, inconsistencies, and omissions exposed through a FastAPI backend.</li>
-        </ul>
+        <p class="item-sub">College of Engineering and Technology Akola · ₹11,000 award for outstanding academic performance</p>
       </div>
-
-      <div class="project-item">
-        <div class="item-header">
-          <span class="item-title">Research Paper Recommendation System | NLP & Recommendation Engine</span>
-          <span class="item-date"><a href="https://github.com/DataScienceEnthusiastic/Research_paper_recommendation" target="_blank">GitHub Repo</a></span>
-        </div>
-        <ul class="bullets">
-          <li>Developed an NLP-based research paper recommender using dual representation learning — TF-IDF for lexical matching and 384-dimensional Sentence-BERT embeddings for semantic similarity across paper titles and abstracts.</li>
-          <li>Engineered an end-to-end preprocessing and retrieval pipeline with LaTeX/citation removal, lemmatization, 10,000-feature TF-IDF vectorization, and cosine-similarity ranking for Top-K recommendations.</li>
-          <li>Benchmarked recommendation quality across 200 random queries at Top-5, Top-10, and Top-20 cutoffs using Precision@K, Mean Reciprocal Rank (MRR), diversity, and catalog coverage.</li>
-          <li>Built a global research-landscape module using K-Means clustering, PCA, and t-SNE, with interactive Plotly visualization to map papers and identify research-topic clusters.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="section">
-      <h2 class="section-title">Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-badge">• Python</div>
-        <div class="skill-badge">• SQL</div>
-        <div class="skill-badge">• Pandas & NumPy</div>
-        <div class="skill-badge">• Scikit-learn</div>
-        <div class="skill-badge">• Statistics</div>
-        <div class="skill-badge">• Machine Learning</div>
-        <div class="skill-badge">• A/B Testing</div>
-        <div class="skill-badge">• RAG & LLMs</div>
-        <div class="skill-badge">• Git & GitHub</div>
-        <div class="skill-badge">• FastAPI</div>
-      </div>
-    </div>
-
-    <div class="section">
-      <h2 class="section-title">Awards & Accomplishments</h2>
-      <p style="font-size:14.5px; color:#2d3748;">
-        <strong>Academic Excellence Award</strong> — College of Engineering and Technology Akola<br>
-        Won Academic Excellence Award worth ₹11,000/- INR for outstanding academic performance.
-      </p>
-    </div>
-
-  </div>
-
+    </section>
+  </main>
 </body>
 </html>
