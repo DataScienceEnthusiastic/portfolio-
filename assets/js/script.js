@@ -45,7 +45,7 @@ if (contactForm) {
     statusEl.textContent = '';
     statusEl.className = 'form-status';
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12000);
+    const timer = setTimeout(() => controller.abort(), 6000);
     try {
       const res = await fetch('https://formsubmit.co/ajax/udaydiware@gmail.com', {
         method: 'POST',
@@ -59,8 +59,12 @@ if (contactForm) {
       statusEl.textContent = '✓ Message sent. I usually reply within a day.';
       statusEl.classList.add('is-success');
     } catch {
-      statusEl.innerHTML = 'Could not send just now — please email me directly at <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>.';
+      // FormSubmit is down/slow: fall back instantly to the visitor's mail app, prefilled.
+      const subject = encodeURIComponent('Portfolio contact — ' + (data.name || ''));
+      const body = encodeURIComponent((data.message || '') + '\n\n— ' + (data.name || '') + ' (' + (data.email || '') + ')');
+      statusEl.innerHTML = 'Form service is slow right now — opening your mail app instead, message prefilled. Or write to <a href="mailto:udaydiware@gmail.com">udaydiware@gmail.com</a>.';
       statusEl.classList.add('is-error');
+      window.location.href = 'mailto:udaydiware@gmail.com?subject=' + subject + '&body=' + body;
     } finally {
       clearTimeout(timer);
       submitBtn.disabled = false;
